@@ -38,14 +38,6 @@ export const highlightReel: Post = {
     },
     { type: "h2", text: "The Flores wedding at San Luis Resort" },
     {
-      type: "image",
-      src: "/media/gallery/flores-wedding-san-luis.jpg",
-      alt: "AV Productionz graphic showing the DJ setup and blue ceiling lighting at the Flores wedding at San Luis Resort in Galveston",
-      width: 1080,
-      height: 1080,
-      caption: "Flores wedding · San Luis Resort, Galveston",
-    },
-    {
       type: "p",
       text: "This ballroom wedding took AV Productionz to Galveston, with the room lit in deep blue behind the DJ setup. At a wedding, lighting and sound should be planned around the space a couple has chosen. If you are budgeting, see [what a wedding DJ costs in Austin](/blog/wedding-dj-cost-austin).",
     },
