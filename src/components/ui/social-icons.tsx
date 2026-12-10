@@ -88,3 +88,24 @@ export function YouTubeIcon({ size = 16, className, strokeWidth = 1.5 }: IconPro
     </svg>
   )
 }
+
+export function MixcloudIcon({ size = 16, className, strokeWidth = 1.5 }: IconProps) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={strokeWidth}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <path d="M5.5 17.5h8.5a3.5 3.5 0 0 0 .3-6.98A5 5 0 0 0 4.9 10.6 3.5 3.5 0 0 0 5.5 17.5z" />
+      <path d="M18 11a3.5 3.5 0 0 1 0 5" />
+      <path d="M20.5 9a6.5 6.5 0 0 1 0 9" />
+    </svg>
+  )
+}
