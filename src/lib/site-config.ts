@@ -43,6 +43,10 @@ export const siteConfig = {
       handle: "@TheDJTr3y",
       url: "https://www.youtube.com/@TheDJTr3y",
     },
+    mixcloud: {
+      handle: "thedjtr3y",
+      url: "https://www.mixcloud.com/thedjtr3y/",
+    },
   },
   nav: [
     { label: "Services", href: "/#services" },
@@ -83,12 +87,13 @@ export const siteConfig = {
   features: {
     // Flip these as assets / copy arrive.
     enableTestimonials: false,
-    enableMixes: false,
+    enableMixes: true,
   },
   mixes: {
-    // Set to a SoundCloud or Mixcloud embed URL once confirmed.
-    // Example: "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/users/123"
-    url: "",
+    // Mixcloud player for one mix. To feature a different mix, swap the part after
+    // feed= for that mix's path (mixcloud.com/thedjtr3y/<mix-name>/ becomes
+    // %2Fthedjtr3y%2F<mix-name>%2F).
+    url: "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&hide_artwork=0&feed=%2Fthedjtr3y%2Furban-rooftop-1128%2F",
   },
 } as const
 

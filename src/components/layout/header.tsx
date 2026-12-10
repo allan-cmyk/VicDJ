@@ -6,7 +6,7 @@ import { Menu, X, Phone } from "lucide-react"
 import { siteConfig } from "@/lib/site-config"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
-import { InstagramIcon, TikTokIcon, YouTubeIcon } from "@/components/ui/social-icons"
+import { InstagramIcon, MixcloudIcon, TikTokIcon, YouTubeIcon } from "@/components/ui/social-icons"
 import { Logo } from "./logo"
 import { PromoBanner, PROMO_BANNER_HEIGHT, usePromoBannerVisible } from "./promo-banner"
 
@@ -82,6 +82,15 @@ export function Header() {
           >
             <YouTubeIcon size={15} />
           </Link>
+          <Link
+            href={siteConfig.socials.mixcloud.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Mixcloud thedjtr3y"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-ivory/15 text-ivory/70 hover:text-champagne hover:border-champagne transition-colors"
+          >
+            <MixcloudIcon size={15} />
+          </Link>
           <Button asChild variant="primary" size="sm">
             <Link href="/#booking">Check my date</Link>
           </Button>
@@ -94,6 +103,7 @@ export function Header() {
               { key: "instagram", label: "Instagram", Icon: InstagramIcon },
               { key: "tiktok", label: "TikTok", Icon: TikTokIcon },
               { key: "youtube", label: "YouTube", Icon: YouTubeIcon },
+              { key: "mixcloud", label: "Mixcloud", Icon: MixcloudIcon },
             ] as const
           ).map(({ key, label, Icon }) => (
             <Link
@@ -176,6 +186,15 @@ export function Header() {
             >
               <YouTubeIcon size={14} />
               <span className="font-mono text-sm tracking-wide">{siteConfig.socials.youtube.handle}</span>
+            </Link>
+            <Link
+              href={siteConfig.socials.mixcloud.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 text-ivory/70 hover:text-champagne"
+            >
+              <MixcloudIcon size={14} />
+              <span className="font-mono text-sm tracking-wide">Mixcloud</span>
             </Link>
             <Button asChild variant="primary" size="md" className="mt-4">
               <Link href="/#booking" onClick={() => setOpen(false)}>Check my date</Link>
