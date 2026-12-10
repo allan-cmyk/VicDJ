@@ -71,6 +71,16 @@ export type GalleryTile =
 
 export const gallery: readonly GalleryTile[] = [
   {
+    type: "video",
+    src: "/media/gallery/tile-reception-packed-floor.mp4",
+    poster: "/media/gallery/tile-reception-packed-floor-poster.jpg",
+    alt: "Packed wedding reception dance floor seen from the DJ booth",
+    caption: "Reception · Packed Floor",
+    category: "weddings",
+    width: 1280,
+    height: 720,
+  },
+  {
     type: "image",
     src: "/media/gallery/wedding-first-dance-monogram.jpg",
     alt: "Bride and groom's first dance in a stone hall with a custom monogram projected on the wall",
@@ -133,16 +143,6 @@ export const gallery: readonly GalleryTile[] = [
     category: "cruise",
     width: 1178,
     height: 625,
-  },
-  {
-    type: "video",
-    src: "/media/gallery/tile-reception-packed-floor.mp4",
-    poster: "/media/gallery/tile-reception-packed-floor-poster.jpg",
-    alt: "Packed wedding reception dance floor seen from the DJ booth",
-    caption: "Reception · Packed Floor",
-    category: "weddings",
-    width: 1280,
-    height: 720,
   },
   {
     type: "image",
