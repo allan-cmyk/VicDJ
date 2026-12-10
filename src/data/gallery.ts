@@ -20,7 +20,7 @@ export const GALLERY_FILTERS: readonly { value: GalleryFilter; label: string }[]
 ] as const
 
 /**
- * The 15 tiles shown by default ("Featured"), in display order. Picked by Vic's
+ * The 18 tiles shown by default ("Featured"), in display order. Picked by Vic's
  * brief: highest-quality shots and reels first, every kind of event covered,
  * the club reel and a truss setup included. Everything else stays reachable
  * through the category filters and "All".
@@ -28,10 +28,13 @@ export const GALLERY_FILTERS: readonly { value: GalleryFilter; label: string }[]
 export const FEATURED_GALLERY_SRCS: readonly string[] = [
   // Weddings first, corporate second, then nightlife and cruise (Allan's review, Nov 2026).
   "/media/gallery/wedding-head-table-sunset.jpg",
+  "/media/gallery/wedding-booth-blue-haze.jpg",
   "/media/gallery/tile-reception-packed-floor.mp4",
   "/media/gallery/wedding-first-dance-monogram.jpg",
+  "/media/gallery/wedding-booth-beams.jpg",
   "/media/gallery/tile-reception-couple-dance.mp4",
   "/media/gallery/wedding-cold-sparks.jpg",
+  "/media/gallery/wedding-booth-green-laser.jpg",
   "/media/gallery/wedding-floral-backdrop.jpg",
   "/media/gallery/corporate-truss-uplighting.jpg",
   "/media/gallery/tile-ballroom-booth-view.mp4",
@@ -67,6 +70,16 @@ export type GalleryTile =
     }
 
 export const gallery: readonly GalleryTile[] = [
+  {
+    type: "video",
+    src: "/media/gallery/tile-reception-packed-floor.mp4",
+    poster: "/media/gallery/tile-reception-packed-floor-poster.jpg",
+    alt: "Packed wedding reception dance floor seen from the DJ booth",
+    caption: "Reception · Packed Floor",
+    category: "weddings",
+    width: 1280,
+    height: 720,
+  },
   {
     type: "image",
     src: "/media/gallery/wedding-first-dance-monogram.jpg",
@@ -132,16 +145,6 @@ export const gallery: readonly GalleryTile[] = [
     height: 625,
   },
   {
-    type: "video",
-    src: "/media/gallery/tile-reception-packed-floor.mp4",
-    poster: "/media/gallery/tile-reception-packed-floor-poster.jpg",
-    alt: "Packed wedding reception dance floor seen from the DJ booth",
-    caption: "Reception · Packed Floor",
-    category: "weddings",
-    width: 1280,
-    height: 720,
-  },
-  {
     type: "image",
     src: "/media/gallery/nightlife-pioneer-point.jpg",
     alt: "DJ Trey smiling and pointing behind a Pioneer DJ setup",
@@ -167,6 +170,33 @@ export const gallery: readonly GalleryTile[] = [
     category: "weddings",
     width: 1080,
     height: 1440,
+  },
+  {
+    type: "image",
+    src: "/media/gallery/wedding-booth-blue-haze.jpg",
+    alt: "DJ Trey mixing at a wedding reception, lit by blue and red haze",
+    caption: "Reception · Behind the Decks",
+    category: "weddings",
+    width: 1600,
+    height: 1068,
+  },
+  {
+    type: "image",
+    src: "/media/gallery/wedding-booth-green-laser.jpg",
+    alt: "DJ Trey leaning over the decks in green light and haze at a wedding reception",
+    caption: "Reception · Green Light",
+    category: "weddings",
+    width: 1600,
+    height: 1068,
+  },
+  {
+    type: "image",
+    src: "/media/gallery/wedding-booth-beams.jpg",
+    alt: "DJ Trey at the decks with colored light beams and guests dancing behind him",
+    caption: "Reception · Light Beams",
+    category: "weddings",
+    width: 1068,
+    height: 1600,
   },
   {
     type: "image",
@@ -278,16 +308,6 @@ export const gallery: readonly GalleryTile[] = [
     category: "nightlife",
     width: 1440,
     height: 1440,
-  },
-  {
-    type: "video",
-    src: "/media/gallery/tile-reception-couple-dance.mp4",
-    poster: "/media/gallery/tile-reception-couple-dance-poster.jpg",
-    alt: "Bride and groom dancing next to the DJ booth under purple uplighting",
-    caption: "Reception · Couple on the Floor",
-    category: "weddings",
-    width: 1280,
-    height: 720,
   },
   {
     type: "image",
@@ -417,6 +437,16 @@ export const gallery: readonly GalleryTile[] = [
     height: 1080,
   },
   {
+    type: "video",
+    src: "/media/gallery/tile-reception-couple-dance.mp4",
+    poster: "/media/gallery/tile-reception-couple-dance-poster.jpg",
+    alt: "Bride and groom dancing next to the DJ booth under purple uplighting",
+    caption: "Reception · Couple on the Floor",
+    category: "weddings",
+    width: 1280,
+    height: 720,
+  },
+  {
     type: "image",
     src: "/media/gallery/cruise-on-the-water.jpg",
     alt: "DJ Trey pointing at the camera with headphones on a boat",
@@ -460,15 +490,6 @@ export const gallery: readonly GalleryTile[] = [
     category: "nightlife",
     width: 960,
     height: 1440,
-  },
-  {
-    type: "image",
-    src: "/media/gallery/flores-wedding-san-luis.jpg",
-    alt: "Luxury ballroom wedding with blue patterned ceiling lighting — Flores Wedding, San Luis Resort, Galveston",
-    caption: "Flores Wedding · San Luis Resort",
-    category: "weddings",
-    width: 1080,
-    height: 1080,
   },
   {
     type: "video",
