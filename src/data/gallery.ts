@@ -310,16 +310,6 @@ export const gallery: readonly GalleryTile[] = [
     height: 1440,
   },
   {
-    type: "video",
-    src: "/media/gallery/tile-reception-couple-dance.mp4",
-    poster: "/media/gallery/tile-reception-couple-dance-poster.jpg",
-    alt: "Bride and groom dancing next to the DJ booth under purple uplighting",
-    caption: "Reception · Couple on the Floor",
-    category: "weddings",
-    width: 1280,
-    height: 720,
-  },
-  {
     type: "image",
     src: "/media/gallery/wedding-lodge-reception.jpg",
     alt: "DJ Trey with the bride and groom in a wood-beamed lodge reception",
@@ -445,6 +435,16 @@ export const gallery: readonly GalleryTile[] = [
     category: "weddings",
     width: 1440,
     height: 1080,
+  },
+  {
+    type: "video",
+    src: "/media/gallery/tile-reception-couple-dance.mp4",
+    poster: "/media/gallery/tile-reception-couple-dance-poster.jpg",
+    alt: "Bride and groom dancing next to the DJ booth under purple uplighting",
+    caption: "Reception · Couple on the Floor",
+    category: "weddings",
+    width: 1280,
+    height: 720,
   },
   {
     type: "image",
