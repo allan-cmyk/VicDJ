@@ -492,15 +492,6 @@ export const gallery: readonly GalleryTile[] = [
     height: 1440,
   },
   {
-    type: "image",
-    src: "/media/gallery/flores-wedding-san-luis.jpg",
-    alt: "Luxury ballroom wedding with blue patterned ceiling lighting — Flores Wedding, San Luis Resort, Galveston",
-    caption: "Flores Wedding · San Luis Resort",
-    category: "weddings",
-    width: 1080,
-    height: 1080,
-  },
-  {
     type: "video",
     src: "/media/gallery/tile-friday.mp4",
     poster: "/media/gallery/tile-friday-poster.jpg",
